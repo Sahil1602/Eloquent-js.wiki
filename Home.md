@@ -25,7 +25,13 @@ Welcome to the Eloquent-js wiki!
  **(Statement) ? condition 1 : condition 2;** Statement in code should give true or false, if true, condition one will run else condition 2.
  
 ## EMPTY VALUES: 
-null and undefined, absence of meaningful values carry no information. They are mostly interchangeable hence "null == undefined" will give true.
+null and undefined, absence of meaningful values carry no information. They are mostly interchangeable hence "null == undefined" will give true. Only difference is that null has a datatype and datatype of undefined is also undefined.
+
+
+
+
+# PROGRAM STRUCTURE
+
 
  
 
