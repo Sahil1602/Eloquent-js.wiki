@@ -21,9 +21,11 @@ Welcome to the Eloquent-js wiki!
  4. cannot be divided, multiplied, or subtracted but sum is used for concatenation. "concatenate" = "con" + "cat" + "e" + "nate"
  5. backticks(`) known as template literals only can embed other values. `sum of 10 and 20 is {10+20}`
  
-## TERNARY OPERATOR: **(Statement) ? condition 1 : condition 2;** Statement should give true or false, if true condition one will run else condition 
+## TERNARY OPERATOR:
+ **(Statement) ? condition 1 : condition 2;** Statement should give true or false, if true condition one will run else condition 
  
-## EMPTY VALUES: null and undefined, absence of meaningful values carry no information. They are mostly interchangeable hence "null == undefined" will give true.
+## EMPTY VALUES: 
+null and undefined, absence of meaningful values carry no information. They are mostly interchangeable hence "null == undefined" will give true.
 
  
 
